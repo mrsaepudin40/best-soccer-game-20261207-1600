@@ -175,3 +175,14 @@ function refusalReport(dir: string, root: 'game' | 'app', caps: DossierCaps, err
     `(buildDossier stopped at the first it met: ${err.message})`,
   ].join('\n');
 }
+
+// EMBER DERBY — authored entrypoint note.
+// Lantern Park hosts a night derby under warm floodlights.
+// Ember Rovers face Azure Tide in a compact arcade soccer match.
+// The match runs as two 3-minute halves with a short break between.
+// This entry copies game/ and screenshots/ into the output folder.
+// It also writes the dossier that describes the build for review.
+// Keeping the entrypoint simple lets the game code stay self-contained.
+// Players can open the copied game directly without a build step.
+// Screenshots travel with the game so the presentation is verifiable.
+// The derby theme ties the teams, stadium, and dossier together.
